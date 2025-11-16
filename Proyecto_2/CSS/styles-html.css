@@ -1,0 +1,77 @@
+body{
+    background-color:rgb(166, 184, 3);
+    background-image: url(../Img/html-background.jpg);
+    color: rgb(0, 0, 0);
+    margin: 20px auto;
+}
+#contenedor{ 
+    margin: 0 auto;
+    width:900px;
+}
+nav{
+    background-color: rgb(33, 129, 13);
+    float: left;
+    height: 80px;
+    text-align: center;
+    width: 900px;
+}
+.btnmenu{
+    color: rgb(0, 0, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    text-decoration:none;
+    width: 300px;
+    float: none;
+}
+header{
+    background-color: rgb(38, 143, 17);
+    float: left;
+    height: 80px;
+    text-align: center;
+    width: 900px;
+}
+aside{
+    background-color: rgb(44, 175, 18);
+    float: left; 
+    height: 150px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 900px;
+}
+section{
+    background-color: rgb(57, 218, 25);
+    float: left; 
+    height: 350px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 300px;
+}
+section2{
+    background-color: rgb(58, 219, 26);
+    float: left; 
+    height: 350px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 300px;
+}
+section3{
+    background-color: rgb(53, 211, 22);
+    float: right; 
+    height: 350px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 300px;
+}
+footer{
+    background-color: rgb(54, 236, 17);
+    float: left; 
+    height: 200px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 900px;
+}

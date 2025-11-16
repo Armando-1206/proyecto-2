@@ -1,0 +1,62 @@
+body{
+    background-color:rgb(184, 130, 130);
+    background-image: url(../Img/inicio-background.png);
+    color: rgb(255, 255, 255);
+    margin: 0px auto;
+}
+#contenedor{ 
+    margin: 0 auto;
+    width:900px;
+}
+nav{
+    background-color: rgb(51, 201, 21);
+    float: left;
+    height: 100px;
+    text-align: center;
+    width: 900px;
+}
+header{
+    background-color: rgb(22, 48, 190);
+    float: left;
+    height: 100px;
+    text-align: center;
+    width: 900px;
+}
+.btnmenu{
+    color: rgb(0, 0, 0);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    text-decoration:none;
+    width: 250px;
+    float: none;
+}
+section{
+    background-color: rgb(241, 90, 3);
+    float: left; 
+    height: 400px;
+    text-align: center;
+    width: 300px;
+}
+section2{
+    background-color: rgb(22, 36, 233);
+    float: left; 
+    height: 400px;
+    text-align: center;
+    width: 300px;
+}
+section3{
+    background-color: rgb(243, 247, 20);
+    float: right; 
+    height: 400px;
+    text-align: center;
+    width: 300px;
+}
+footer{
+    background-color: rgb(136, 8, 119);
+    float: left; 
+    height: 110px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 900px;
+}

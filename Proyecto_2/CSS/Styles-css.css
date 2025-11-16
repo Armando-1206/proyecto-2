@@ -1,0 +1,77 @@
+body{
+    background-color:rgb(28, 9, 202);
+    background-image: url(../Img/css-background.jpg);
+    color: rgb(0, 0, 0);
+    margin: 0px auto;
+}
+#contenedor{ 
+    margin: 0 auto;
+    width:900px;
+}
+nav{
+    background-color: rgba(37, 94, 141, 0.733);
+    float: left;
+    height: 100px;
+    text-align: center;
+    width: 900px;
+}
+.btnmenu{
+    color: rgb(0, 0, 0);
+    font-family: 'Gill Sans' 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    text-decoration:none;
+    width: 800px;
+    float: none;
+}
+header{
+    background-color: rgba(28, 72, 107, 0.699);
+    float: left;
+    height: 80px;
+    text-align: center;
+    width: 900px;
+}
+aside{
+    background-color: rgba(30, 76, 114, 0.705);
+    float: left; 
+    height: 200px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 900px;
+}
+section{
+    background-color: rgba(45, 115, 173, 0.74);
+    float: left; 
+    height: 400px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 300px;
+}
+section2{
+    background-color: rgba(45, 115, 173, 0.747);
+    float: left; 
+    height: 400px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 300px;
+}
+section3{
+    background-color: rgba(45, 115, 173, 0.733);
+    float: right; 
+    height: 400px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 300px;
+}
+footer{
+    background-color: rgba(54, 133, 197, 0.747);
+    float: left; 
+    height: 200px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 900px;
+}
